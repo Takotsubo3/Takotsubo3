@@ -1,25 +1,28 @@
-## Hi there I'm Céléna👋
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=takotsubo3"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-device?username=takotsubo3&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pet-device?username=takotsubo3&mode=dark&v=2026-11-11" width="100%" alt="Céléna L'entété's code pet" />
+</picture></a>
 
-# 💫 About Me:
-Aspiring student with a strong interest in building interactive, user-friendly digital experiences 🌟
+<sub>My pet grows with my real contributions: a 13-week streak fills its meter, a full year of weeks makes it glow, and two quiet weeks put it to sleep until my next commit.</sub>
 
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-about?username=takotsubo3&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pet-about?username=takotsubo3&mode=dark&v=2026-11-11" width="100%" alt="About Céléna L'entété: Aspiring student with a strong interest in building interactive, user-friendly digital experiences" />
+</picture>
 
-# 💻 Tech Stack:
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Nuxt JS](https://img.shields.io/badge/Nuxt-002E3B?style=for-the-badge&logo=nuxt.js&logoColor=#00DC82) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) ![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+<a href="https://github.com/Takotsubo3/home-alone_v2"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=takotsubo3&i=0&r=home-alone_v2&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pet-card?username=takotsubo3&i=0&r=home-alone_v2&mode=dark&v=2026-11-11" width="49%" alt="home-alone_v2: version 2 of the home-alone repo" /></picture></a> <a href="https://github.com/Takotsubo3/Botanica"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=takotsubo3&i=1&r=Botanica&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pet-card?username=takotsubo3&i=1&r=Botanica&mode=dark&v=2026-11-11" width="49%" alt="Botanica: " /></picture></a>
+<a href="https://github.com/Takotsubo3/citrus-travel-agency-wdd"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=takotsubo3&i=2&r=citrus-travel-agency-wdd&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pet-card?username=takotsubo3&i=2&r=citrus-travel-agency-wdd&mode=dark&v=2026-11-11" width="49%" alt="citrus-travel-agency-wdd: " /></picture></a>
 
----
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-stack?username=takotsubo3&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pet-stack?username=takotsubo3&mode=dark&v=2026-11-11" width="100%" alt="Languages: PHP, TypeScript, JavaScript, CSS, HTML, SCSS" />
+</picture>
 
-### 📫 Connect with Me
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/celena-lentete/)  
-✉️ Email: [Email](mailto:claire.lentete@outlook.com)
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-log?username=takotsubo3&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pet-log?username=takotsubo3&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
 
----
-### 🛠️ Projects
-- **Interactive Escape Game** - Built with HTML/CSS/JS. [GitHub Repo]([link](https://github.com/Takotsubo3/home-alone_v2))
-- **SkillSwipe** - Tinder-style platform for internships. [GitHub Repo](link)
+<a href="https://github.com/takotsubo3">GitHub</a>
 
----
-
-[![](https://visitcount.itsvg.in/api?id=Takotsubo3&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<sub>Code Pet · fed by my real contributions · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=takotsubo3">GitSkins</a></sub>
